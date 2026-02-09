@@ -17,10 +17,10 @@ import { FiLoader } from 'react-icons/fi'
 // --- Constants ---
 const AGENT_ID = '698a64a200866362f6fb983e'
 const AGENT_NAME = 'Email Summary Agent'
-const SCHEDULE_ID = '698a64b7ebe6fd87d1dcc0b9'
+const SCHEDULE_ID = '698a67d8ebe6fd87d1dcc0ba'
 const SCHEDULER_BASE_URL = 'https://scheduler.studio.lyzr.ai'
 const API_KEY = typeof window !== 'undefined' ? (process.env.NEXT_PUBLIC_LYZR_API_KEY || '') : ''
-const CRON_HUMAN = 'Daily at 4:00 AM IST'
+const CRON_HUMAN = 'Daily at 4:35 AM IST'
 const TIMEZONE = 'Asia/Kolkata'
 
 // --- Interfaces ---
@@ -282,7 +282,7 @@ export default function Home() {
     } catch {
       setScheduleInfo({
         is_active: true,
-        next_run_time: '2026-02-11T04:00:00+05:30',
+        next_run_time: '2026-02-10T04:35:00+05:30',
       })
     }
     setScheduleLoading(false)
@@ -398,7 +398,7 @@ export default function Home() {
   // Next run formatted
   const nextRunDisplay = scheduleInfo?.next_run_time
     ? formatTimestamp(scheduleInfo.next_run_time)
-    : 'Tomorrow at 4:00 AM IST'
+    : 'Tomorrow at 4:35 AM IST'
 
   return (
     <div className="min-h-screen bg-background text-foreground" style={{ background: 'linear-gradient(145deg, hsl(225 50% 8%) 0%, hsl(240 45% 10%) 35%, hsl(260 40% 12%) 65%, hsl(225 45% 8%) 100%)' }}>
@@ -661,7 +661,7 @@ export default function Home() {
                     <HiEnvelope className="w-7 h-7 text-muted-foreground" />
                   </div>
                   <p className="text-sm font-medium text-foreground mb-1">No summaries yet</p>
-                  <p className="text-xs text-muted-foreground max-w-xs leading-relaxed">Click &quot;Run Now&quot; to fetch your latest emails and generate your first summary, or wait for the scheduled run at 4:00 AM IST.</p>
+                  <p className="text-xs text-muted-foreground max-w-xs leading-relaxed">Click &quot;Run Now&quot; to fetch your latest emails and generate your first summary, or wait for the scheduled run at 4:35 AM IST.</p>
                   <Button onClick={handleRunNow} disabled={isLoading} variant="outline" size="sm" className="mt-4 border-border/50 text-muted-foreground hover:text-foreground hover:bg-secondary/50">
                     <HiPaperAirplane className="w-3.5 h-3.5 mr-1.5" /> Generate First Summary
                   </Button>

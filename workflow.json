@@ -3,7 +3,7 @@
     {
       "id": "input_node",
       "type": "Input",
-      "label": "Scheduled Trigger (Daily 4 AM IST)",
+      "label": "Scheduled Trigger (Daily 4:35 AM IST)",
       "nodeCategory": "input"
     },
     {

@@ -26,14 +26,14 @@
   ],
   "schedules": [
     {
-      "schedule_id": "698a64b7ebe6fd87d1dcc0b9",
+      "schedule_id": "698a67d8ebe6fd87d1dcc0ba",
       "agent_id": "698a64a200866362f6fb983e",
       "agent_name": "Email Summary Agent",
-      "cron_expression": "0 4 * * *",
+      "cron_expression": "35 4 * * *",
       "timezone": "Asia/Kolkata",
       "message": "Fetch my last 10 emails from Gmail and send me a comprehensive summary email with key information, importance levels, and action items for each email.",
       "is_active": true,
-      "next_run_time": "2026-02-11T04:00:00+05:30",
+      "next_run_time": "2026-02-10T04:35:00+05:30",
       "max_retries": 3,
       "retry_delay": 300
     }
