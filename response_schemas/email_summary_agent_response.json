@@ -1,0 +1,66 @@
+{
+  "agent_name": "Email Summary Agent",
+  "agent_id": "698a64a200866362f6fb983e",
+  "agent_purpose": "Email analyst and summarizer that fetches last 10 emails from Gmail, analyzes content, generates summary, and sends it via email",
+  "description": "Response schema for Email Summary Agent. Result contains a summary string and a data object with email analytics: total_emails_fetched (number), high/medium/low_priority_count (numbers), total_action_items (number), summary_sent (boolean), and summary_date (string).",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "total_emails_fetched": "number",
+        "high_priority_count": "number",
+        "medium_priority_count": "number",
+        "low_priority_count": "number",
+        "total_action_items": "number",
+        "summary_sent": "boolean",
+        "summary_date": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample response: Fetched the last 10 emails from your Gmail inbox, analyzed sender, subject, importance, and action items for each, and prepared a comprehensive daily summary email, which was sent to your address.",
+      "data": {
+        "total_emails_fetched": 10,
+        "high_priority_count": 2,
+        "medium_priority_count": 4,
+        "low_priority_count": 4,
+        "total_action_items": 3,
+        "summary_sent": true,
+        "summary_date": "June 8, 2024"
+      }
+    },
+    "metadata": {
+      "agent_name": "Email Summary Agent",
+      "timestamp": "2024-06-08T15:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-09T22:52:54.641454",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample response: Fetched the last 10 emails from your Gmail inbox, analyzed sender, subject, importance, and action items for each, and prepared a comprehensive daily summary email, which was sent to your address.",
+      "data": {
+        "total_emails_fetched": 10,
+        "high_priority_count": 2,
+        "medium_priority_count": 4,
+        "low_priority_count": 4,
+        "total_action_items": 3,
+        "summary_sent": true,
+        "summary_date": "June 8, 2024"
+      }
+    },
+    "metadata": {
+      "agent_name": "Email Summary Agent",
+      "timestamp": "2024-06-08T15:00:00Z"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agents": [
+    {
+      "agent_id": "698a64a200866362f6fb983e",
+      "name": "Email Summary Agent",
+      "description": "Fetches last 10 emails from Gmail, analyzes content to extract key information (sender, subject, importance, action items), generates a concise summary, and sends it to the user's email address",
+      "agent_role": "Email Analyst and Summarizer",
+      "agent_goal": "Fetch the last 10 emails from the user's Gmail inbox, analyze each email for sender, subject, importance level, and action items, then compose and send a comprehensive daily summary email to the user",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tool_configs": [
+        {
+          "tool_name": "gmail",
+          "tool_source": "composio",
+          "action_names": ["GMAIL_FETCH_EMAILS", "GMAIL_SEND_EMAIL"],
+          "persist_auth": true
+        }
+      ],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema": "response_schemas/email_summary_agent_response.json"
+    }
+  ],
+  "schedules": [
+    {
+      "schedule_id": "698a64b7ebe6fd87d1dcc0b9",
+      "agent_id": "698a64a200866362f6fb983e",
+      "agent_name": "Email Summary Agent",
+      "cron_expression": "0 4 * * *",
+      "timezone": "Asia/Kolkata",
+      "message": "Fetch my last 10 emails from Gmail and send me a comprehensive summary email with key information, importance levels, and action items for each email.",
+      "is_active": true,
+      "next_run_time": "2026-02-11T04:00:00+05:30",
+      "max_retries": 3,
+      "retry_delay": 300
+    }
+  ],
+  "rag_ids": [],
+  "workflow_pattern": "single_agent_scheduled",
+  "created_at": "2026-02-09T22:50:31Z"
+}

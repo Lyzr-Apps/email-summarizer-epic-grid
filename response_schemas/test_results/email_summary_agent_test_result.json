@@ -1,0 +1,29 @@
+{
+  "agent_name": "Email Summary Agent",
+  "agent_id": "698a64a200866362f6fb983e",
+  "test_message": "Fetch my last 10 emails from Gmail and send me a comprehensive summary email with key information, importance levels, and action items for each email.",
+  "expected_purpose": "Email analyst and summarizer that fetches last 10 emails from Gmail, analyzes content, generates summary, and sends it via email",
+  "timestamp": "2026-02-09T22:52:34.893065",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "summary": "Fetched your 10 most recent Gmail inbox emails, analyzed and categorized them as High, Medium, or Low priority, extracted action items, and sent a comprehensive daily summary email to your account.",
+      "data": {
+        "total_emails_fetched": 10,
+        "high_priority_count": 3,
+        "medium_priority_count": 5,
+        "low_priority_count": 2,
+        "total_action_items": 6,
+        "summary_sent": true,
+        "summary_date": "February 10, 2026"
+      }
+    },
+    "metadata": {
+      "agent_name": "Email Summary Agent",
+      "timestamp": "2026-02-10T23:59:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"Fetched your 10 most recent Gmail inbox emails, analyzed and categorized them as High, Medium, or Low priority, extracted action items, and sent a comprehensive daily summary email to your account.\",\n    \"data\": {\n      \"total_emails_fetched\": 10,\n      \"high_priority_count\": 3,\n      \"medium_priority_count\": 5,\n      \"low_priority_count\": 2,\n      \"total_action_items\": 6,\n      \"summary_sent\": true,\n      \"summary_date\": \"February 10, 2026\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Summary Agent\",\n    \"timestamp\": \"2026-02-10T23:59:00Z\"\n  }\n}"
+}
